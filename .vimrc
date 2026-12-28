@@ -97,6 +97,8 @@ call plug#begin('~/.vim/plugged')
 
     Plug 'vim-fuzzbox/fuzzbox.vim'
     Plug 'lervag/vimtex'
+
+    Plug 'macguirerintoul/night_owl_light.vim'
 call plug#end()
 " }}}
 
